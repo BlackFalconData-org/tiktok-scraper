@@ -21,9 +21,9 @@ Your **$5 monthly platform credit** is enough to run this actor right away — a
 
 ## Key features
 
-**Search with filters** — Search by keyword and location. Filter by published within, region, post type, and more.
+**Search with filters** — Search by keyword, or paste a profile, hashtag, sound or post link. Filter by publish date, post type and minimum views, likes, comments or shares.
 
-**Detail enrichment** — Fetch full descriptions, structured metadata for each video.
+**Transcripts** — Switch on `includeDetails` to get the spoken text of each video that has a caption track, with time codes.
 
 **Incremental mode** — Only get new or changed videos since your last run. Content hash per video — no duplicates, no re-processing.
 
@@ -207,7 +207,7 @@ One object per video. Example record:
   "inputSource": "sourdough bread",
   "keyword": "sourdough bread",
   "region": "SG",
-  "title": "Sourdough Bread Recipe for Beginners Step-by-Step Tutorial INGREDIENTS • 500g unbleached bread flour (4 cups) • 350g water (1½ cups) • 100g active sourdough starter (⅓ cup) • 10g s…"
+  "title": "My first sourdough loaf, step by step #sourdough #baking"
 }
 ```
 
